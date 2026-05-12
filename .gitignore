@@ -1,0 +1,139 @@
+# ============================================
+# JAVA & SPRING BOOT
+# ============================================
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Exclude target folders but keep src
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ============================================
+# IDE FILES
+# ============================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# ============================================
+# SECURITY - SENSITIVE FILES (NOT ON GITHUB)
+# ============================================
+
+# ✅ application-dev.properties contains real DB password - NEVER COMMIT
+application-dev.properties
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.dev
+
+# Local secrets
+secrets/
+keys/
+*.pem
+*.key
+*.crt
+
+# IDE secrets
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dataSources.local.xml
+
+# ============================================
+# ✅ application-prod.properties - CAN COMMIT (no secrets, uses ${VAR})
+# ============================================
+
+# ============================================
+# LOGS & DATABASE
+# ============================================
+
+# Log files
+*.log
+logs/
+log/
+
+# Database
+*.db
+*.sqlite
+*.h2.db
+*.h2.trace.db
+
+# ============================================
+# OS FILES
+# ============================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+*.tmp
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+*.swp
+*.swo
+
+# ============================================
+# DOCKER
+# ============================================
+
+docker-compose.override.yml
+*.pid
+
+# ============================================
+# TEST & COVERAGE
+# ============================================
+
+test-output/
+coverage/
+*.jacoco

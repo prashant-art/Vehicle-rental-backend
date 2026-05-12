@@ -1,0 +1,76 @@
+# ============================================
+# DOCKER IGNORE - Ye files image me nahi jayengi
+# ============================================
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE Files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# Build directories
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# Logs
+*.log
+logs/
+log/
+
+# Test files
+src/test/
+*.test.js
+*.test.ts
+*.spec.js
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+*~
+
+# Secrets (Important!)
+application-dev.properties
+.env
+.env.*
+secrets/
+keys/
+*.pem
+*.key
+*.crt
+
+# Docker related (avoid recursion)
+Dockerfile
+.dockerignore
+docker-compose*.yml
+*.dockerignore
+
+# Documentation
+README.md
+HELP.md
+LICENSE
+*.md
+
+# Temporary files
+*.lock
+*.pid
+*.log
+
+# Maven wrapper (already in builder)
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
